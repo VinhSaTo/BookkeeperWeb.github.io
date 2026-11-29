@@ -256,7 +256,7 @@ const BOOKS = [
   "author": "Shirley Jackson",
   "genre": "Kinh dị",
   "publisher": "NXB Văn Học",
-  "price": null,
+  "price": 75000,
   "image": "images/26.png",
   "desc": "Một nhóm người đến khảo sát ngôi nhà Hill House nổi tiếng với những hiện tượng siêu nhiên. Những bí mật đáng sợ dần xuất hiện, tạo nên bầu không khí ám ảnh và căng thẳng."
  },
