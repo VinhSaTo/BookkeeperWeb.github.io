@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bookkeeper</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#/" aria-label="Bookkeeper"><img src="images/logo.png" alt="Bookkeeper"></a>
+  <nav id="nav">
+    <a href="#/products" data-k="products">Sản phẩm</a>
+    <a href="#/products?genre=L%C3%A3ng%20m%E1%BA%A1n" data-k="Lãng mạn">Lãng mạn</a>
+    <a href="#/products?genre=Ti%E1%BB%83u%20thuy%E1%BA%BFt" data-k="Tiểu thuyết">Tiểu thuyết</a>
+    <a href="#/products?genre=Kinh%20d%E1%BB%8B" data-k="Kinh dị">Kinh dị</a>
+    <a href="#/products?genre=H%C3%A0i%20k%E1%BB%8Bch" data-k="Hài kịch">Hài kịch</a>
+    <a href="#/about" data-k="about">Về chúng tôi</a>
+    <a href="#/feedback" data-k="feedback">Góp ý</a>
+  </nav>
+  <form class="search" id="sf">
+    <input id="q" placeholder="Tìm sách, tác giả..." autocomplete="off">
+    <button aria-label="Tìm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1e1e1e" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
+  </form>
+  <button class="ico" id="acc" aria-label="Tài khoản"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></button>
+  <a class="ico" href="#/cart" aria-label="Giỏ hàng"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 4h3l2.5 11h10L21 7H7"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg><span class="badge" id="badge">0</span></a>
+</header>
+<main id="view"></main>
+<footer><img class="flogo" src="images/logo.png" alt="Bookkeeper"><div>© Bookkeeper – Sách hay cho mọi nhà</div></footer>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
